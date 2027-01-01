@@ -13,7 +13,7 @@
     {
       "binding": "DB",
       "database_name": "elevate-2027",
-      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "database_id": "763b3b0e-cce3-4b7d-b54a-b02a07342bf9",
       "migrations_dir": "migrations"
     }
   ],
