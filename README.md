@@ -71,6 +71,10 @@ The first deployment intentionally returns a 401 response (private by default) b
 
 Cloudflare Access verifies the user before requests arrive; the Worker additionally validates the RS256 Access JWT (issuer, audience, expiry, identity and exact owner email) for every API and asset request. D1 queries use bound parameters and are restricted to the owner. Unauthenticated and cross-origin writes fail closed.
 
+### Automatic Cloudflare deployments
+
+For the existing `elevate-2027-cloudflare` Worker, connect the private GitHub repository under Settings → Builds. Set production branch to `main`, keep builds enabled, set build command to `npm run build`, deploy command to `npx wrangler deploy`, and root directory to `/`. After connecting, a new push to `main` starts the first build. Check the deployment/build history for success before opening the production URL. Do not roll back to a pre-authentication configuration or disable Access if login is pending.
+
 ## Migrate your existing records
 
 1. Open your original Elevate Site at https://elevate-2027-shashank.closedcactus4096.chatgpt.site.
