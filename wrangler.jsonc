@@ -18,9 +18,9 @@
     }
   ],
   "vars": {
-    "ACCESS_TEAM_DOMAIN": "REPLACE_WITH_TEAM.cloudflareaccess.com",
-    "ACCESS_AUD": "REPLACE_WITH_ACCESS_APPLICATION_AUDIENCE",
-    "OWNER_EMAIL": "REPLACE_WITH_YOUR_EMAIL"
+    "ACCESS_TEAM_DOMAIN": "muddy-lake-281f.cloudflareaccess.com",
+    "ACCESS_AUD": "1a526f819d877c3bb5102b80ab983e7b1b45b66fb75d6dce4650f0917d544d16",
+    "OWNER_EMAIL": "shashankmarwade99@gmail.com"
   },
   "account_id": "0f98e82d7857cada79e67ae90df081ed"
 }
