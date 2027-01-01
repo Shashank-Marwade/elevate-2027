@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars*
+.env*
+!*.example
+*.local
+*.backup.json
+elevate-2027-backup.json
